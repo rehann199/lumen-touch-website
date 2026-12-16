@@ -2,7 +2,7 @@
 
 ## What it is
 
-lumentouch.app introduces the app, lets visitors try the look of its effects and gives them a way to reach support.
+We created the Lumen Touch website. lumentouch.app introduces the app, lets visitors try the look of its effects and gives them a way to reach support.
 
 ## Features
 
@@ -23,7 +23,7 @@ lumentouch.app introduces the app, lets visitors try the look of its effects and
 
 | Item | Detail |
 |---|---|
-| Project | Marketing and support website for an Android app |
+| Project | Marketing and support website for an Android app, created by us |
 | Pages | Landing page, privacy policy, terms and contact |
 | Preview | An on-page phone shows the effects |
 | Contact | A form with a simple puzzle to deter spam |

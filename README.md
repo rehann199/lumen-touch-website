@@ -2,7 +2,7 @@
 
 # Lumen Touch website
 
-**The product website for Lumen Touch, with a live effect preview, legal pages and a contact form.**
+**The product website we created for Lumen Touch, with a live effect preview, legal pages and a contact form.**
 
 ### [Live website: lumentouch.app](https://lumentouch.app)
 
@@ -29,7 +29,7 @@ TanStack Start · React · TypeScript · Tailwind CSS · Supabase
 
 |  |  |
 |---|---|
-| **Project** | Marketing and support website for an Android app |
+| **Project** | Marketing and support website for an Android app, created by us |
 | **Pages** | Landing page, privacy policy, terms and contact |
 | **Preview** | An on-page phone shows the effects |
 | **Contact** | A form with a simple puzzle to deter spam |

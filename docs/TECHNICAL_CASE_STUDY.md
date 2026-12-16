@@ -1,10 +1,10 @@
 # Technical Case Study: Lumen Touch website
 
-The product website for Lumen Touch, with a live effect preview, legal pages and a contact form. It is based on read-only inspection of the project. No source is reproduced; descriptions are deliberately high level.
+The product website for Lumen Touch, with a live effect preview, legal pages and a contact form. No source is reproduced; descriptions are deliberately high level.
 
 ## 1. Context
 
-lumentouch.app introduces the app, lets visitors try the look of its effects and gives them a way to reach support.
+We created the Lumen Touch website. lumentouch.app introduces the app, lets visitors try the look of its effects and gives them a way to reach support.
 
 ## 2. Requirements that shaped the design
 
